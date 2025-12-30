@@ -1,0 +1,72 @@
+/* ===== Page Background ===== */
+body {
+  background-color: #0f172a; /* dark navy */
+  color: #e5e7eb; /* light text */
+  font-family: Arial, sans-serif;
+}
+
+.App {
+  padding: 20px;
+}
+
+/* ===== Heading ===== */
+h2 {
+  color: #38bdf8; /* sky blue */
+  margin-bottom: 15px;
+}
+
+/* ===== Table ===== */
+.bp4-html-table {
+  background-color: #020617;
+  color: #e5e7eb;
+  border-radius: 8px;
+}
+
+.bp4-html-table th {
+  background-color: #1e293b;
+  color: #38bdf8;
+}
+
+.bp4-html-table td {
+  background-color: #020617;
+}
+
+/* ===== Buttons ===== */
+.bp4-button.bp4-intent-success {
+  background-color: #16a34a !important;
+}
+
+.bp4-button.bp4-intent-primary {
+  background-color: #2563eb !important;
+}
+
+.bp4-button.bp4-intent-danger {
+  background-color: #dc2626 !important;
+}
+
+/* ===== Dialog ===== */
+.bp4-dialog {
+  background-color: #020617;
+  color: #e5e7eb;
+}
+
+.bp4-dialog h4 {
+  color: #38bdf8;
+}
+
+/* ===== Inputs ===== */
+.bp4-input,
+.bp4-html-select select {
+  background-color: #020617;
+  color: #e5e7eb;
+  border: 1px solid #334155;
+}
+
+.bp4-input::placeholder {
+  color: #94a3b8;
+}
+
+/* ===== Footer ===== */
+.bp4-dialog-footer {
+  border-top: 1px solid #334155;
+}
